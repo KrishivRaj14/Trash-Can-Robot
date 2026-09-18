@@ -1,5 +1,5 @@
 """
-Live camera stream viewer.
+LLive camera stream viewer.
 Run this on the Pi, then on any device on the SAME WIFI NETWORK, open a browser to:
 
     http://<pi's IP address>:5000
